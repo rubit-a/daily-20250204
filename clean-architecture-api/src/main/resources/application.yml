@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: clean-architecture-api
+
+server:
+  port: 8080
+
+logging:
+  level:
+    com.example.cleanarchitecture: DEBUG
+    org.springframework.web: INFO

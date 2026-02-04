@@ -3,22 +3,32 @@
 ## 📋 프로젝트 셋업
 
 ### 초기 설정
-- [ ] Spring Initializr로 프로젝트 생성 (Gradle Kotlin, Spring Boot 3.x)
-- [ ] `build.gradle.kts` 설정
-- [ ] 필수 패키지 설치
-  - [ ] spring-boot-starter-web
-  - [ ] spring-boot-starter-validation
-  - [ ] jackson-module-kotlin
-  - [ ] kotlin-reflect
-- [ ] 개발 패키지 설치
-  - [ ] spring-boot-devtools (선택)
-  - [ ] mockk (테스트용)
-- [ ] 폴더 구조 생성
+- [x] Spring Initializr로 프로젝트 생성 (Gradle Kotlin, Spring Boot 3.5.0)
+- [x] `build.gradle.kts` 설정
+- [x] 필수 패키지 설치
+  - [x] spring-boot-starter-web
+  - [x] spring-boot-starter-validation
+  - [x] jackson-module-kotlin
+  - [x] kotlin-reflect
+- [x] 개발 패키지 설치
+  - [x] spring-boot-devtools
+  - [x] mockk (테스트용, 버전 1.13.9)
+- [x] 폴더 구조 생성
   ```
   src/main/kotlin/com/example/cleanarchitecture/
   ├── domain/
+  │   ├── entity/
+  │   ├── repository/
+  │   ├── usecase/
+  │   │   └── dto/
+  │   └── exception/
   ├── data/
+  │   ├── repository/
+  │   └── datasource/
   └── presentation/
+      ├── controller/
+      ├── dto/
+      └── exception/
   ```
 
 ---
@@ -172,15 +182,18 @@
 ## 🚀 Application 설정
 
 ### application.yml
-- [ ] `src/main/resources/application.yml` 생성
-  - [ ] `spring.application.name` 설정
-  - [ ] `server.port` 설정 (8080)
-  - [ ] `logging.level` 설정 (선택)
+- [x] `src/main/resources/application.yml` 생성
+  - [x] `spring.application.name` 설정 (clean-architecture-api)
+  - [x] `server.port` 설정 (8080)
+  - [x] `logging.level` 설정 (DEBUG for cleanarchitecture, INFO for spring.web)
 
 ### Main Application
 - [ ] `CleanArchitectureApplication.kt` 생성
   - [ ] `@SpringBootApplication` 어노테이션
   - [ ] `main()` 함수에서 `runApplication<>()` 호출
+
+> **참고**: 현재 `com.example.clean_architecture_api` 패키지에 `DemoApplication.kt`가 있습니다.
+> Clean Architecture 구조를 적용하려면 `com.example.cleanarchitecture` 패키지로 변경이 필요합니다.
 
 ---
 
@@ -318,16 +331,17 @@
 ## 📊 완료율
 
 ### 필수 항목 완료율
-- Domain Layer: ___ / 15
-- Data Layer: ___ / 8
-- Presentation Layer: ___ / 12
-- Application: ___ / 4
-- 테스트: ___ / 20
+- 프로젝트 셋업: 7 / 7 ✅
+- Domain Layer: 0 / 15
+- Data Layer: 0 / 8
+- Presentation Layer: 0 / 12
+- Application: 3 / 4
+- 테스트: 0 / 20
 
-**총 진행률**: ___ / 59 (___%)
+**총 진행률**: 10 / 66 (15%)
 
 ### 선택 항목 완료율
-- 추가 도전 과제: ___ / 16
+- 추가 도전 과제: 0 / 16
 
 ---
 
