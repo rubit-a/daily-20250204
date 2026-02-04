@@ -46,15 +46,15 @@
   - [x] 외부 의존성 없음 확인 (순수 Kotlin만)
 
 ### Repository 인터페이스
-- [ ] `UserRepository.kt` 인터페이스 생성
-  - [ ] `findById(id: String): User?`
-  - [ ] `findByEmail(email: String): User?`
-  - [ ] `findAll(): List<User>`
-  - [ ] `save(user: User): User`
-  - [ ] `update(user: User): User`
-  - [ ] `delete(id: String)`
-  - [ ] 구현체 없이 인터페이스만 정의
-  - [ ] Spring 어노테이션 없음 (순수 Kotlin)
+- [x] `UserRepository.kt` 인터페이스 생성
+  - [x] `findById(id: String): User?`
+  - [x] `findByEmail(email: String): User?`
+  - [x] `findAll(): List<User>`
+  - [x] `save(user: User): User`
+  - [x] `update(user: User): User`
+  - [x] `deleteById(id: String): Boolean`
+  - [x] 구현체 없이 인터페이스만 정의
+  - [x] Spring 어노테이션 없음 (순수 Kotlin)
 
 ### Custom Exceptions
 - [ ] `DomainExceptions.kt` 생성
@@ -329,13 +329,13 @@
 
 ### 필수 항목 완료율
 - 프로젝트 셋업: 7 / 7 ✅
-- Domain Layer: 8 / 15
+- Domain Layer: 16 / 23
 - Data Layer: 0 / 8
 - Presentation Layer: 0 / 12
 - Application: 4 / 4 ✅
 - 테스트: 0 / 20
 
-**총 진행률**: 19 / 66 (29%)
+**총 진행률**: 27 / 74 (36%)
 
 ### 선택 항목 완료율
 - 추가 도전 과제: 0 / 16
