@@ -57,10 +57,10 @@
   - [x] Spring 어노테이션 없음 (순수 Kotlin)
 
 ### Custom Exceptions
-- [ ] `DomainExceptions.kt` 생성
-  - [ ] `UserNotFoundException` 클래스
-  - [ ] `EmailAlreadyExistsException` 클래스
-  - [ ] `RuntimeException` 상속
+- [x] `DomainExceptions.kt` 생성
+  - [x] `UserNotFoundException` 클래스
+  - [x] `EmailAlreadyExistsException` 클래스
+  - [x] `RuntimeException` 상속
 
 ### Use Case DTO
 - [ ] `UserUseCaseDto.kt` 생성
@@ -329,13 +329,13 @@
 
 ### 필수 항목 완료율
 - 프로젝트 셋업: 7 / 7 ✅
-- Domain Layer: 16 / 23
+- Domain Layer: 20 / 27
 - Data Layer: 0 / 8
 - Presentation Layer: 0 / 12
 - Application: 4 / 4 ✅
 - 테스트: 0 / 20
 
-**총 진행률**: 27 / 74 (36%)
+**총 진행률**: 31 / 78 (40%)**
 
 ### 선택 항목 완료율
 - 추가 도전 과제: 0 / 16
