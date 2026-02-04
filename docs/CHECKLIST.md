@@ -63,9 +63,9 @@
   - [x] `RuntimeException` 상속
 
 ### Use Case DTO
-- [ ] `UserUseCaseDto.kt` 생성
-  - [ ] `CreateUserInput` data class
-  - [ ] `UpdateUserInput` data class (nullable 필드)
+- [x] `UserUseCaseDto.kt` 생성
+  - [x] `CreateUserInput` data class
+  - [x] `UpdateUserInput` data class
 
 ### Use Cases
 - [ ] `CreateUserUseCase.kt`
@@ -329,13 +329,13 @@
 
 ### 필수 항목 완료율
 - 프로젝트 셋업: 7 / 7 ✅
-- Domain Layer: 20 / 27
+- Domain Layer: 23 / 30
 - Data Layer: 0 / 8
 - Presentation Layer: 0 / 12
 - Application: 4 / 4 ✅
 - 테스트: 0 / 20
 
-**총 진행률**: 31 / 78 (40%)**
+**총 진행률**: 34 / 81 (42%)
 
 ### 선택 항목 완료율
 - 추가 도전 과제: 0 / 16
