@@ -125,57 +125,57 @@
 ## 🎨 Presentation Layer (API)
 
 ### Request/Response DTO
-- [ ] `UserDto.kt` 생성
-  - [ ] `CreateUserRequest` data class
-    - [ ] `@field:NotBlank` 어노테이션
-    - [ ] `@field:Size(min = 2)` 어노테이션
-    - [ ] `@field:Email` 어노테이션
-  - [ ] `UpdateUserRequest` data class (nullable 필드)
-  - [ ] `UserResponse` data class
-    - [ ] `companion object`에 `from(user)` 메서드
-  - [ ] `ErrorResponse` data class
+- [x] `UserDto.kt` 생성
+  - [x] `CreateUserRequest` data class
+    - [x] `@field:NotBlank` 어노테이션
+    - [x] `@field:Size(min = 2)` 어노테이션
+    - [x] `@field:Email` 어노테이션
+  - [x] `UpdateUserRequest` data class
+  - [x] `UserResponse` data class
+    - [x] `companion object`에 `from(user)` 메서드
+  - [x] `ErrorResponse` data class
 
 ### Controller
-- [ ] `UserController.kt` 생성
-  - [ ] 모든 Use Case 의존성 주입
-  - [ ] `@RestController` 어노테이션
-  - [ ] `@RequestMapping("/api/users")` 어노테이션
-  - [ ] `create()` 메서드
-    - [ ] `@PostMapping` 어노테이션
-    - [ ] `@ResponseStatus(HttpStatus.CREATED)`
-    - [ ] `@Valid @RequestBody` 파라미터
-    - [ ] CreateUserUseCase 호출
-  - [ ] `getAll()` 메서드
-    - [ ] `@GetMapping` 어노테이션
-    - [ ] `map { UserResponse.from(it) }` 활용
-  - [ ] `getById()` 메서드
-    - [ ] `@GetMapping("/{id}")`
-    - [ ] `@PathVariable` 파라미터
-  - [ ] `update()` 메서드
-    - [ ] `@PutMapping("/{id}")`
-    - [ ] `@Valid @RequestBody` 파라미터
-  - [ ] `delete()` 메서드
-    - [ ] `@DeleteMapping("/{id}")`
-    - [ ] `@ResponseStatus(HttpStatus.NO_CONTENT)`
+- [x] `UserController.kt` 생성
+  - [x] 모든 Use Case 의존성 주입
+  - [x] `@RestController` 어노테이션
+  - [x] `@RequestMapping("/api/users")` 어노테이션
+  - [x] `createUser()` 메서드
+    - [x] `@PostMapping` 어노테이션
+    - [x] `HttpStatus.CREATED` 반환
+    - [x] `@Valid @RequestBody` 파라미터
+    - [x] CreateUserUseCase 호출
+  - [x] `getAllUsers()` 메서드
+    - [x] `@GetMapping` 어노테이션
+    - [x] `map { UserResponse.from(it) }` 활용
+  - [x] `getUserById()` 메서드
+    - [x] `@GetMapping("/{id}")`
+    - [x] `@PathVariable` 파라미터
+  - [x] `updateUser()` 메서드
+    - [x] `@PutMapping("/{id}")`
+    - [x] `@Valid @RequestBody` 파라미터
+  - [x] `deleteUser()` 메서드
+    - [x] `@DeleteMapping("/{id}")`
+    - [x] `HttpStatus.NO_CONTENT` 반환
 
 ### Global Exception Handler
-- [ ] `GlobalExceptionHandler.kt` 생성
-  - [ ] `@RestControllerAdvice` 어노테이션
-  - [ ] `handleUserNotFound()` 메서드
-    - [ ] `@ExceptionHandler(UserNotFoundException::class)`
-    - [ ] 404 상태 코드 반환
-  - [ ] `handleEmailAlreadyExists()` 메서드
-    - [ ] `@ExceptionHandler(EmailAlreadyExistsException::class)`
-    - [ ] 409 상태 코드 반환
-  - [ ] `handleIllegalArgument()` 메서드
-    - [ ] `@ExceptionHandler(IllegalArgumentException::class)`
-    - [ ] 400 상태 코드 반환
-  - [ ] `handleValidationErrors()` 메서드
-    - [ ] `@ExceptionHandler(MethodArgumentNotValidException::class)`
-    - [ ] 필드 에러 메시지 조합
-    - [ ] 400 상태 코드 반환
-  - [ ] `handleGenericException()` 메서드
-    - [ ] 500 상태 코드 반환
+- [x] `GlobalExceptionHandler.kt` 생성
+  - [x] `@RestControllerAdvice` 어노테이션
+  - [x] `handleUserNotFoundException()` 메서드
+    - [x] `@ExceptionHandler(UserNotFoundException::class)`
+    - [x] 404 상태 코드 반환
+  - [x] `handleEmailAlreadyExistsException()` 메서드
+    - [x] `@ExceptionHandler(EmailAlreadyExistsException::class)`
+    - [x] 409 상태 코드 반환
+  - [x] `handleIllegalArgumentException()` 메서드
+    - [x] `@ExceptionHandler(IllegalArgumentException::class)`
+    - [x] 400 상태 코드 반환
+  - [x] `handleValidationException()` 메서드
+    - [x] `@ExceptionHandler(MethodArgumentNotValidException::class)`
+    - [x] 필드 에러 메시지 조합
+    - [x] 400 상태 코드 반환
+  - [x] `handleGenericException()` 메서드
+    - [x] 500 상태 코드 반환
 
 ---
 
@@ -331,11 +331,11 @@
 - 프로젝트 셋업: 7 / 7 ✅
 - Domain Layer: 30 / 30 ✅
 - Data Layer: 8 / 8 ✅
-- Presentation Layer: 0 / 12
+- Presentation Layer: 12 / 12 ✅
 - Application: 4 / 4 ✅
 - 테스트: 0 / 20
 
-**총 진행률**: 49 / 89 (55%)
+**총 진행률**: 61 / 101 (60%)
 
 ### 선택 항목 완료율
 - 추가 도전 과제: 0 / 16
