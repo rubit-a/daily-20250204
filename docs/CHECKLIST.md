@@ -68,57 +68,57 @@
   - [x] `UpdateUserInput` data class
 
 ### Use Cases
-- [ ] `CreateUserUseCase.kt`
-  - [ ] 이메일 중복 검사 로직
-  - [ ] `User.create()`로 엔티티 생성
-  - [ ] Repository를 통해 저장
-  - [ ] `@Service` 어노테이션
-  - [ ] Constructor injection
+- [x] `CreateUserUseCase.kt`
+  - [x] 이메일 중복 검사 로직
+  - [x] `User.create()`로 엔티티 생성
+  - [x] Repository를 통해 저장
+  - [x] `@Service` 어노테이션
+  - [x] Constructor injection
 
-- [ ] `GetUserUseCase.kt`
-  - [ ] ID로 사용자 조회
-  - [ ] 없으면 `UserNotFoundException` throw
-  - [ ] Elvis operator (`?:`) 활용
-  - [ ] `@Service` 어노테이션
+- [x] `GetUserByIdUseCase.kt`
+  - [x] ID로 사용자 조회
+  - [x] 없으면 `UserNotFoundException` throw
+  - [x] Elvis operator (`?:`) 활용
+  - [x] `@Service` 어노테이션
 
-- [ ] `GetAllUsersUseCase.kt`
-  - [ ] 전체 사용자 목록 반환
-  - [ ] `@Service` 어노테이션
+- [x] `GetAllUsersUseCase.kt`
+  - [x] 전체 사용자 목록 반환
+  - [x] `@Service` 어노테이션
 
-- [ ] `UpdateUserUseCase.kt`
-  - [ ] 사용자 존재 확인
-  - [ ] 이메일 변경 시 중복 검사
-  - [ ] Entity의 update 메서드 사용
-  - [ ] `let` 활용하여 nullable 처리
-  - [ ] `@Service` 어노테이션
+- [x] `UpdateUserUseCase.kt`
+  - [x] 사용자 존재 확인
+  - [x] 이메일 변경 시 중복 검사
+  - [x] Entity의 update 메서드 사용
+  - [x] `let` 활용하여 nullable 처리
+  - [x] `@Service` 어노테이션
 
-- [ ] `DeleteUserUseCase.kt`
-  - [ ] 사용자 존재 확인
-  - [ ] Repository를 통해 삭제
-  - [ ] `@Service` 어노테이션
+- [x] `DeleteUserUseCase.kt`
+  - [x] 사용자 존재 확인
+  - [x] Repository를 통해 삭제
+  - [x] `@Service` 어노테이션
 
 ---
 
 ## 💾 Data Layer (데이터 접근)
 
 ### Data Source
-- [ ] `InMemoryDataSource.kt` 생성
-  - [ ] `ConcurrentHashMap<String, User>`로 데이터 저장
-  - [ ] `insert(user)` 메서드
-  - [ ] `findById(id)` 메서드
-  - [ ] `findByEmail(email)` 메서드 (firstOrNull 활용)
-  - [ ] `findAll()` 메서드
-  - [ ] `update(user)` 메서드
-  - [ ] `delete(id)` 메서드
-  - [ ] `@Component` 어노테이션
+- [x] `InMemoryDataSource.kt` 생성
+  - [x] `ConcurrentHashMap<String, User>`로 데이터 저장
+  - [x] `save(user)` 메서드
+  - [x] `findById(id)` 메서드
+  - [x] `findByEmail(email)` 메서드 (firstOrNull 활용)
+  - [x] `findAll()` 메서드
+  - [x] `update(user)` 메서드
+  - [x] `deleteById(id)` 메서드
+  - [x] `@Component` 어노테이션
 
 ### Repository 구현체
-- [ ] `UserRepositoryImpl.kt` 생성
-  - [ ] `UserRepository` 인터페이스 구현
-  - [ ] `InMemoryDataSource` 의존성 주입
-  - [ ] 모든 메서드를 DataSource로 위임
-  - [ ] `@Repository` 어노테이션
-  - [ ] Domain 객체(User)만 반환
+- [x] `UserRepositoryImpl.kt` 생성
+  - [x] `UserRepository` 인터페이스 구현
+  - [x] `InMemoryDataSource` 의존성 주입
+  - [x] 모든 메서드를 DataSource로 위임
+  - [x] `@Repository` 어노테이션
+  - [x] Domain 객체(User)만 반환
 
 ---
 
@@ -329,13 +329,13 @@
 
 ### 필수 항목 완료율
 - 프로젝트 셋업: 7 / 7 ✅
-- Domain Layer: 23 / 30
-- Data Layer: 0 / 8
+- Domain Layer: 30 / 30 ✅
+- Data Layer: 8 / 8 ✅
 - Presentation Layer: 0 / 12
 - Application: 4 / 4 ✅
 - 테스트: 0 / 20
 
-**총 진행률**: 34 / 81 (42%)
+**총 진행률**: 49 / 89 (55%)
 
 ### 선택 항목 완료율
 - 추가 도전 과제: 0 / 16
