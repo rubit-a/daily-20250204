@@ -36,14 +36,14 @@
 ## 🏗️ Domain Layer (비즈니스 핵심)
 
 ### Entity
-- [ ] `User.kt` 엔티티 생성 (data class)
-  - [ ] id, name, email, createdAt, updatedAt 필드
-  - [ ] `init` 블록에서 유효성 검사
-  - [ ] 이메일 형식 검증 (Extension Function)
-  - [ ] 이름 길이 검증 (최소 2자)
-  - [ ] `companion object`에 `create()` 팩토리 메서드
-  - [ ] `updateName()`, `updateEmail()` 메서드
-  - [ ] 외부 의존성 없음 확인 (순수 Kotlin만)
+- [x] `User.kt` 엔티티 생성 (data class)
+  - [x] id, name, email, createdAt, updatedAt 필드
+  - [x] `init` 블록에서 유효성 검사
+  - [x] 이메일 형식 검증 (Extension Function)
+  - [x] 이름 길이 검증 (최소 2자)
+  - [x] `companion object`에 `create()` 팩토리 메서드
+  - [x] `updateName()`, `updateEmail()` 메서드
+  - [x] 외부 의존성 없음 확인 (순수 Kotlin만)
 
 ### Repository 인터페이스
 - [ ] `UserRepository.kt` 인터페이스 생성
@@ -188,12 +188,9 @@
   - [x] `logging.level` 설정 (DEBUG for cleanarchitecture, INFO for spring.web)
 
 ### Main Application
-- [ ] `CleanArchitectureApplication.kt` 생성
-  - [ ] `@SpringBootApplication` 어노테이션
-  - [ ] `main()` 함수에서 `runApplication<>()` 호출
-
-> **참고**: 현재 `com.example.clean_architecture_api` 패키지에 `DemoApplication.kt`가 있습니다.
-> Clean Architecture 구조를 적용하려면 `com.example.cleanarchitecture` 패키지로 변경이 필요합니다.
+- [x] `CleanArchitectureApplication.kt` 생성
+  - [x] `@SpringBootApplication` 어노테이션
+  - [x] `main()` 함수에서 `runApplication<>()` 호출
 
 ---
 
@@ -332,13 +329,13 @@
 
 ### 필수 항목 완료율
 - 프로젝트 셋업: 7 / 7 ✅
-- Domain Layer: 0 / 15
+- Domain Layer: 8 / 15
 - Data Layer: 0 / 8
 - Presentation Layer: 0 / 12
-- Application: 3 / 4
+- Application: 4 / 4 ✅
 - 테스트: 0 / 20
 
-**총 진행률**: 10 / 66 (15%)
+**총 진행률**: 19 / 66 (29%)
 
 ### 선택 항목 완료율
 - 추가 도전 과제: 0 / 16

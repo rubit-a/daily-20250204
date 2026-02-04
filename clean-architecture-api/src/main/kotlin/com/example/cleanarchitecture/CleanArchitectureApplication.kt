@@ -1,11 +1,11 @@
-package com.example.clean_architecture_api
+package com.example.cleanarchitecture
 
 import org.springframework.boot.autoconfigure.SpringBootApplication
 import org.springframework.boot.runApplication
 
 @SpringBootApplication
-class DemoApplication
+class CleanArchitectureApplication
 
 fun main(args: Array<String>) {
-	runApplication<DemoApplication>(*args)
+    runApplication<CleanArchitectureApplication>(*args)
 }
