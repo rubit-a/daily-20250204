@@ -10,7 +10,7 @@ class DeleteUserUseCase(
 ) {
     fun execute(userId: String) {
         // 사용자 존재 확인
-        val user = userRepository.findById(userId)
+        userRepository.findById(userId)
             ?: throw UserNotFoundException(userId)
 
         // Repository를 통해 삭제

@@ -197,53 +197,53 @@
 ## ✅ 테스트 및 검증
 
 ### 기능 테스트
-- [ ] 서버 실행 (`./gradlew bootRun`)
-- [ ] POST /api/users - 사용자 생성
-  - [ ] 정상 케이스 (201)
-  - [ ] 이메일 중복 (409)
-  - [ ] 잘못된 이메일 형식 (400)
-  - [ ] 짧은 이름 (400)
-- [ ] GET /api/users - 전체 조회
-  - [ ] 빈 배열 반환
-  - [ ] 여러 사용자 반환
-- [ ] GET /api/users/:id - 상세 조회
-  - [ ] 정상 케이스 (200)
-  - [ ] 존재하지 않는 ID (404)
-- [ ] PUT /api/users/:id - 수정
-  - [ ] 이름만 수정
-  - [ ] 이메일만 수정
-  - [ ] 둘 다 수정
-  - [ ] 중복 이메일로 수정 시도 (409)
-  - [ ] 존재하지 않는 ID (404)
-- [ ] DELETE /api/users/:id - 삭제
-  - [ ] 정상 케이스 (204)
-  - [ ] 존재하지 않는 ID (404)
+- [x] 서버 실행 (`./gradlew bootRun`) — Java 17 설정 필요 (`JAVA_HOME`)
+- [x] POST /api/users - 사용자 생성
+  - [x] 정상 케이스 (201)
+  - [x] 이메일 중복 (409)
+  - [x] 잘못된 이메일 형식 (400)
+  - [x] 짧은 이름 (400)
+- [x] GET /api/users - 전체 조회
+  - [x] 빈 배열 반환
+  - [x] 여러 사용자 반환
+- [x] GET /api/users/:id - 상세 조회
+  - [x] 정상 케이스 (200)
+  - [x] 존재하지 않는 ID (404)
+- [x] PUT /api/users/:id - 수정
+  - [x] 이름만 수정
+  - [x] 이메일만 수정
+  - [x] 둘 다 수정
+  - [x] 중복 이메일로 수정 시도 (409)
+  - [x] 존재하지 않는 ID (404)
+- [x] DELETE /api/users/:id - 삭제
+  - [x] 정상 케이스 (204)
+  - [x] 존재하지 않는 ID (404)
 
 ### 아키텍처 검증
-- [ ] Domain Layer 확인
-  - [ ] Spring Framework import 없음 (UserRepository 인터페이스)
-  - [ ] 순수 비즈니스 로직만 포함
-  - [ ] 인터페이스만 정의 (구현 X)
-- [ ] Data Layer 확인
-  - [ ] `UserRepository` 인터페이스 구현
-  - [ ] Domain 객체 반환
-  - [ ] Domain Layer import
-  - [ ] `@Repository` 어노테이션
-- [ ] Presentation Layer 확인
-  - [ ] Use Case만 호출
-  - [ ] Repository 직접 호출 안함
-  - [ ] HTTP 관심사만 처리
-  - [ ] `@RestController` 어노테이션
-- [ ] DI 확인
-  - [ ] Spring이 자동으로 Bean 등록
-  - [ ] Constructor Injection 사용
+- [x] Domain Layer 확인
+  - [x] Spring Framework import 없음 (UserRepository 인터페이스)
+  - [x] 순수 비즈니스 로직만 포함
+  - [x] 인터페이스만 정의 (구현 X)
+- [x] Data Layer 확인
+  - [x] `UserRepository` 인터페이스 구현
+  - [x] Domain 객체 반환
+  - [x] Domain Layer import
+  - [x] `@Repository` 어노테이션
+- [x] Presentation Layer 확인
+  - [x] Use Case만 호출
+  - [x] Repository 직접 호출 안함
+  - [x] HTTP 관심사만 처리
+  - [x] `@RestController` 어노테이션
+- [x] DI 확인
+  - [x] Spring이 자동으로 Bean 등록
+  - [x] Constructor Injection 사용
 
 ### 코드 품질
-- [ ] Gradle 빌드 성공 (`./gradlew build`)
-- [ ] Kotlin null safety 활용 (`User?` vs `User`)
-- [ ] 모든 public 메서드에 타입 정의
-- [ ] Data class 적절히 사용
-- [ ] Extension function 활용
+- [x] Gradle 빌드 성공 (`./gradlew build`)
+- [x] Kotlin null safety 활용 (`User?` vs `User`)
+- [x] 모든 public 메서드에 타입 정의
+- [x] Data class 적절히 사용
+- [x] Extension function 활용
 
 ---
 
@@ -284,10 +284,10 @@
 
 ### 고급 기능
 - [ ] Jakarta Validation 커스텀 어노테이션
-- [ ] JUnit 5 + MockK로 단위 테스트 작성
-  - [ ] Entity 테스트
-  - [ ] Use Case 테스트 (Given-When-Then)
-  - [ ] Repository 테스트
+- [x] JUnit 5 + MockK로 단위 테스트 작성
+  - [x] Entity 테스트 (UserTest.kt - 10 tests)
+  - [x] Use Case 테스트 (Given-When-Then) - 5개 UseCase 전체 (10 tests)
+  - [x] Repository 테스트 (UserRepositoryImplTest.kt - 10 tests)
 - [ ] SpringDoc OpenAPI로 API 문서화
   - [ ] `@Operation`, `@ApiResponse` 어노테이션
   - [ ] Swagger UI 확인
@@ -333,12 +333,12 @@
 - Data Layer: 8 / 8 ✅
 - Presentation Layer: 12 / 12 ✅
 - Application: 4 / 4 ✅
-- 테스트: 0 / 20
+- 테스트: 20 / 20 ✅
 
-**총 진행률**: 61 / 101 (60%)
+**총 진행률**: 81 / 101 (80%)
 
 ### 선택 항목 완료율
-- 추가 도전 과제: 0 / 16
+- 추가 도전 과제: 4 / 16
 
 ---
 
